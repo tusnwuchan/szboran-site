@@ -1,0 +1,1 @@
+import{f as e}from"./cart.UuLOTcAp.js";document.addEventListener(`click`,t=>{let n=t.target instanceof Element?t.target.closest(`[data-demo-tip]`):null;n&&e(n.getAttribute(`data-demo-tip`))});

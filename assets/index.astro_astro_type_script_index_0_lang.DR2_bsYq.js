@@ -1,0 +1,1 @@
+import{f as e,n as t}from"./cart.UuLOTcAp.js";var n=JSON.parse(document.getElementById(`scene-data`)?.textContent||`{}`);document.querySelectorAll(`[data-scene]`).forEach(r=>{r.addEventListener(`click`,()=>{let i=n[r.getAttribute(`data-scene`)]||[],a=t(i);e(a?`已加入 ${a} 项，可以在服务清单里增减`:`这一组已经都在清单里了`)})});
