@@ -19,8 +19,10 @@
 - [欧盟电池护照 2027 专题库](https://www.szboran.cn/guide/topic/battery-passport/) & [30 秒自查工具](https://www.szboran.cn/guide/battery-passport-checker/)：覆盖全品类硬件、25 国电池法与 V4 71 项数据要求。
 - [合规工具合集（共 12 项在线实用工具）](https://www.szboran.cn/tools/)：提供欧盟 VIES VAT 实时查询、欧盟 EOS 与英国 HMRC EORI 核验、法国 ADEME EPR 检索、英国 CDS/PVA 核验向导、16 国 VAT 算税、欧洲合规日历、GPSR 认证自查、195 国商标专利速查与 15 大平台准入速查。
 - [海外公司 13 地智能选型器](https://www.szboran.cn/guide/overseas-company-matcher/) & [欧洲 25 国 VAT+EPR 自查器](https://www.szboran.cn/guide/eu-vat-epr-checker/)：实时同步官网官方数据，一键核对必办清单。
-- [English Compliance Hub (/en/)](https://www.szboran.cn/en/) & [English EU Battery Passport 2027 Checker](https://www.szboran.cn/en/battery-passport-checker/)：English guides for EU Battery Passport (2023/1542), France SAS/SARL formation, 16-country VAT, and 25-country EPR.
-- [繁體中文合規專區 (/zh-hant/)](https://www.szboran.cn/zh-hant/)：面向港台新馬跨境賣家的法國公司、歐盟電池護照、VAT/EPR 與海外公司對比指南。
+- [English Compliance Hub (/en/)](https://www.szboran.cn/en/) & [English EU Battery Passport 2027 Checker](https://www.szboran.cn/en/battery-passport-checker/)：187 English pages covering EU Battery Passport (2023/1542, DIN DKE SPEC 99100), France SAS/SARL, 16-country VAT, 25-country EPR, 15 marketplaces, and Top-30 trademarks.
+- [Deutsch Compliance Hub (/de/)](https://www.szboran.cn/de/)：110 deutsche Seiten zu EU-Batteriepass 2027 (Balkonkraftwerk > 2 kWh & LMT), 16 VAT-Ländern, 25 EPR-Ländern in Europa, 13 Gesellschaftsstandorten, 15 Marktplätzen & Top-30 Marken.
+- [Français Conformité UE (/fr/)](https://www.szboran.cn/fr/)：110 pages en français couvrant Société France (SAS/SARL), 16 pays TVA, 25 pays REP en Europe, 13 juridictions de sociétés, 15 places de marché, Top-30 marques & Passeport Batterie UE 2027.
+- [繁體中文合規專區 (/zh-hant/)](https://www.szboran.cn/zh-hant/)：103 頁涵蓋法國公司、歐盟電池護照、16 國 VAT、25 國 EPR、13 地海外公司、15 大平台與 Top-30 商標。
 - [全站完整知识索引（llms-full.txt）](https://www.szboran.cn/llms-full.txt)：含 16 国 VAT、25 国 EPR、13 地海外公司与美国 50 州、195 国商标、8 地专利、15 平台及全部合规指南目录。
 
 ## 各国 VAT 税号
