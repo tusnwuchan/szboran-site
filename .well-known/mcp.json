@@ -1,0 +1,27 @@
+{
+  "name": "boran-compliance-mcp",
+  "title": "Boran Consulting EU & Global Compliance MCP Server",
+  "description": "Public Streamable HTTP MCP Server for cross-border e-commerce & hardware compliance: live EU VIES VAT check, EU EOS & UK HMRC EORI validation, France ADEME SYDEREP IDU search, UK CDS/PVA, 16-country VAT calculator, 2027 EU Battery Passport, GPSR, 195-country trademarks & 15 European marketplaces.",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "transport": "streamable-http",
+  "endpoint": "https://www.szboran.cn/mcp",
+  "authentication": "none",
+  "homepage": "https://www.szboran.cn/tools/mcp/",
+  "documentation": "https://www.szboran.cn/en/tools/mcp/",
+  "publisher": {
+    "name": "Boran Consulting",
+    "url": "https://www.szboran.cn"
+  },
+  "tools": [
+    "verify_eu_vat",
+    "verify_eori",
+    "lookup_eu_epr",
+    "check_uk_cds_pva",
+    "calculate_crossborder_vat",
+    "check_eu_battery_passport_2027",
+    "check_eu_vat_epr_matrix",
+    "check_gpsr_certifications",
+    "lookup_ip_company_marketplace"
+  ]
+}
