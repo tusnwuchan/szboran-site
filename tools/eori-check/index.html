@@ -370,12 +370,16 @@ const wxId = "szboran888";
     btn1.disabled = btn2.disabled = true;
     btn1.textContent = '核验中…';
     btn2.textContent = '批量核验中…';
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : null;
     try {
       var res = await fetch(api + '/v1/tools/eori', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ eoris: codes }),
+        signal: ctrl ? ctrl.signal : undefined,
       });
+      if (timer) clearTimeout(timer);
       var data = await res.json();
       if (!res.ok || !data || !data.ok) throw new Error((data && data.message) || '接口暂时不可用');
       renderCards(data.results || []);

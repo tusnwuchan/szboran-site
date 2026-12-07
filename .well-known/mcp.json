@@ -1,17 +1,25 @@
 {
-  "name": "boran-compliance-mcp",
-  "title": "Boran Consulting EU & Global Compliance MCP Server",
-  "description": "Public Streamable HTTP MCP Server for cross-border e-commerce & hardware compliance: live EU VIES VAT check, EU EOS & UK HMRC EORI validation, France ADEME SYDEREP IDU search, UK CDS/PVA, 16-country VAT calculator, 2027 EU Battery Passport, GPSR, 195-country trademarks & 15 European marketplaces.",
-  "version": "1.0.0",
+  "name": "cn.szboran/boran-compliance-mcp",
+  "title": "Boran Consulting EU & Global E-Commerce Compliance MCP Server",
+  "description": "Public zero-auth Streamable HTTP MCP Server (v1.2.0) with 13 compliance tools, 4 regulatory resources, and 3 audit prompts for EU VIES VAT, EORI, France ADEME EPR, France SIREN corporate lookup (GDPR PII-stripped), 2027 EU Battery Passport, EU GPSR labels, marketplace error diagnostics & 195-country trademarks.",
+  "version": "1.2.0",
   "protocolVersion": "2025-03-26",
   "transport": "streamable-http",
   "endpoint": "https://www.szboran.cn/mcp",
   "authentication": "none",
-  "homepage": "https://www.szboran.cn/tools/mcp/",
+  "homepage": "https://www.szboran.cn/en/tools/mcp/",
   "documentation": "https://www.szboran.cn/en/tools/mcp/",
+  "serverJson": "https://www.szboran.cn/server.json",
+  "repository": "https://github.com/szboran-consulting/boran-compliance-mcp",
+  "legalDisclaimer": "Informational compliance reference only; does not constitute formal legal, tax, or licensed attorney advice.",
   "publisher": {
     "name": "Boran Consulting",
     "url": "https://www.szboran.cn"
+  },
+  "capabilities": {
+    "tools": 13,
+    "resources": 4,
+    "prompts": 3
   },
   "tools": [
     "verify_eu_vat",
@@ -22,6 +30,10 @@
     "check_eu_battery_passport_2027",
     "check_eu_vat_epr_matrix",
     "check_gpsr_certifications",
-    "lookup_ip_company_marketplace"
+    "lookup_ip_company_marketplace",
+    "verify_france_company_siren",
+    "generate_gpsr_label_spec",
+    "diagnose_marketplace_compliance_error",
+    "suggest_trademark_nice_classes"
   ]
 }

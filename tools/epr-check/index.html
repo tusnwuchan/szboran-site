@@ -410,8 +410,13 @@ const wxId = "szboran888";
     if (curCountry !== 'fr') { renderDe(curCountry, q); return; }
     btn.disabled = true;
     btn.textContent = '查询中…';
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : null;
     try {
-      var res = await fetch(api + '/v1/tools/epr?country=fr&q=' + encodeURIComponent(q));
+      var res = await fetch(api + '/v1/tools/epr?country=fr&q=' + encodeURIComponent(q), {
+        signal: ctrl ? ctrl.signal : undefined,
+      });
+      if (timer) clearTimeout(timer);
       var data = await res.json();
       if (!res.ok || !data || !data.ok) throw new Error((data && data.message) || '接口暂时不可用');
       renderFr(data);

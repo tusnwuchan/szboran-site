@@ -422,12 +422,25 @@ const wxId = "szboran888";
     if (window.brTrack) window.brTrack('tool_use', { tool_key: 'vat-check', country_code: cc, action: 'submit' });
     btnEl.disabled = true;
     btnEl.textContent = '查询中…';
+    renderResult({
+      cc: cc,
+      code: cc + raw,
+      tone: '',
+      pill: '',
+      badge: '正在连接官方接口…',
+      notice: '正在实时查询' + (cc === 'GB' ? '英国 HMRC' : '欧委会 VIES') + ' 官方数据库，通常需 3–12 秒，请稍候…',
+      rows: [['国家 / 地区', cc], ['本地格式预检', '已通过']],
+    });
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : null;
     try {
       var res = await fetch(api + '/v1/tools/vat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ countryCode: cc, vatNumber: raw }),
+        signal: ctrl ? ctrl.signal : undefined,
       });
+      if (timer) clearTimeout(timer);
       var data = await res.json();
       if (!res.ok || !data || !data.ok) throw new Error((data && data.message) || '接口暂时不可用');
       var rows = [
@@ -456,16 +469,21 @@ const wxId = "szboran888";
         officialLabel: data.countryCode === 'GB' ? '打开 HMRC 官网' : '打开 VIES 官网',
       });
     } catch (e) {
+      if (timer) clearTimeout(timer);
+      var isTimeout = e && e.name === 'AbortError';
       if (localOnly) renderResult(localOnly);
       else renderResult({
         cc: cc, code: cc + raw, tone: 'tw-cert--warn', pill: 'tw-pill--warn',
-        badge: '格式通过 · 接口暂未连通',
-        notice: '已完成本地格式预检（符合 ' + cc + ' 规则），当前实时代理接口暂未连通（' + (e && e.message ? e.message : '网络波动') + '），请直接点击下方 VIES 官网核对。',
+        badge: isTimeout ? '官方接口响应超时 · 格式已通过' : '格式通过 · 接口暂未连通',
+        notice: isTimeout
+          ? '已完成本地格式预检（符合 ' + cc + ' 规则），但欧委会 VIES 官方实时接口响应超过 15 秒，请稍后重试或直接前往 VIES 官网核对。'
+          : '已完成本地格式预检（符合 ' + cc + ' 规则），当前实时代理接口暂未连通（' + (e && e.message ? e.message : '网络波动') + '），请直接点击下方 VIES 官网核对。',
         rows: [['国家 / 地区', cc], ['本地格式预检', '通过']],
         officialUrl: 'https://ec.europa.eu/taxation_customs/vies/#/vat-validation',
         officialLabel: '打开 VIES 官网',
       });
     } finally {
+      if (timer) clearTimeout(timer);
       btnEl.disabled = false;
       btnEl.textContent = '立即查询';
     }
