@@ -1693,9 +1693,9 @@
 - [中国股东注册美国公司选 LLC 还是 C 型公司？5472 表、ITIN、EIN 与 50 州选型实操](https://www.szboran.cn/guide/us-llc-vs-ccorp-5472-guide/) [海外公司]：全面对比中国跨境卖家注册美国 C 型公司（C-Corp）与有限责任公司（LLC）的联邦税制、ITIN 与 Form 5472 强制申报风险、FBA/海外仓 ECI 认定边界、EIN 办理周期及全美 50 州注册选型要点。
 - [无线车载充气泵与锂电高压洗车枪卖欧洲：免护照但严查 2027 第 11 条可拆卸与多国 EPR](https://www.szboran.cn/guide/wireless-tire-inflator-car-washer-pressure-gun-battery-eu/) [EPR 环保合规]：针对亚马逊欧洲站、Temu 与 TikTok Shop 汽配爆品——无线便携车载打气泵（Tire Inflator）与 21V/48V 锂电便携高压洗车水枪，拆解免电池护照条件、第 11 条快拆 vs 封死改版、机械压力安全与欧洲多国 EPR。
 
-## 八、English & Traditional Chinese International Hubs (/en/ 122 Pages & /zh-hant/ 58 Pages)
+## 八、English & Traditional Chinese International Hubs (/en/ 185+ Pages & /zh-hant/ 58 Pages)
 
-- [English Cross-Border Compliance Hub](https://www.szboran.cn/en/)：Global compliance hub for Chinese & international exporters covering 2027 EU Battery Passport, France/Germany/UK/US/HK/SG companies, 16-country VAT, 25-country EPR, and 195-country trademarks.
+- [English Cross-Border Compliance Hub](https://www.szboran.cn/en/)：Global compliance hub for Chinese & international exporters covering 2027 EU Battery Passport (+20 hardware deep-dives under /en/battery-passport/), France/Germany/UK/US/HK/SG companies, 16-country VAT, 25-country EPR, 15 marketplaces (/en/platforms/), and Top-30 English trademark country pages (/en/trademark/).
 - [EU Battery Passport 2027 Guide (English)](https://www.szboran.cn/en/eu-battery-passport-2027/) & [30-Second Interactive Checker](https://www.szboran.cn/en/battery-passport-checker/)
 - [France SAS & SARL Company Formation (English)](https://www.szboran.cn/en/france-company-formation/)
 - [Amazon Pan-EU Poland-First VAT Strategy (English)](https://www.szboran.cn/en/amazon-pan-eu-poland-first-vat/) & [中文波兰仓专题](https://www.szboran.cn/guide/topic/poland-first-vat/)
