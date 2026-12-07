@@ -14,7 +14,7 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
-- [合规资讯与政策指南（共 1575 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
+- [合规资讯与政策指南（共 1579 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
 - [合规工具合集（共 16 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
   - [VAT 有效性查询](https://www.szboran.cn/tools/vat-check/)（欧盟 27 国 + 英国）：对接欧盟 VIES 官方接口实时核验 27 国及北爱尔兰 VAT 税号，并支持英国 VAT 本地 Mod-97 算法预检与 HMRC 官方入口直达。
   - [EORI 有效性查询](https://www.szboran.cn/tools/eori-check/)（欧盟 EOS + 英国 GB）：自动识别英国 GB 与欧盟 27 国 / 北爱尔兰 XI 前缀，分别对接 HMRC 与欧盟海关 EOS 官方公开接口实时验证清关有效性。
@@ -126,13 +126,17 @@
 - [Worten](https://www.szboran.cn/platforms/worten/)：葡萄牙、西班牙的电器与综合零售平台。
 - [Fyndiq](https://www.szboran.cn/platforms/fyndiq/)：瑞典本土电商平台。
 
-## 七、合规资讯专题指南全文目录（共 1575 篇）
+## 七、合规资讯专题指南全文目录（共 1579 篇）
 
 - [2026–2027 欧盟跨境合规法规生效时间表：PPWR、电池护照与 EPR](https://www.szboran.cn/guide/eu-2026-2027-ppwr-battery-passport-regulatory-deadlines/) [EPR 环保合规]：汇总 2026–2027 跨境卖家必盯的欧盟与美国法规强制生效节点：GPSR 执法、PPWR 包装法规 (EU) 2025/40、2027-02-18 欧盟电池护照、德国塑料法与奥地利 EPR 季度窗口。
 - [欧洲出海合规上线排期指南：VAT、EORI、EPR 与欧代先后顺序拆解](https://www.szboran.cn/guide/eu-cross-border-compliance-launch-roadmap-vat-epr/) [VAT 税务]：按主体所在地、直邮/FBA/泛欧仓与产品属性，同步官网 16 国 VAT 与 25 国 EPR 参考周期，系统拆解德国、法国、英国、意大利与西班牙的合规办理先后顺序。
 - [欧盟 GPSR 欧代与法国 Triman 包装标签实操指南：必备要素与避坑](https://www.szboran.cn/guide/eu-gpsr-triman-ce-weee-packaging-label-guide/) [授权代表与认证]：对照欧盟 GPSR (EU) 2023/988 第 9/16 条、CE/UKCA、WEEE 垃圾桶与法国 Triman 规范，拆解商品与外包装合规标签的必备字段、随附说明书要求及常见审核驳回坑点。
 - [4 大出海行业打包合规方案：储能电池、3C、玩具纺织与欧洲本土店](https://www.szboran.cn/guide/four-high-value-industry-eu-compliance-bundles-playbook/) [跨境平台合规]：按产品行业视角系统拆解储能锂电池、带电 3C 小家电、儿童玩具与纺织家居、欧洲本土店出海四大高需求场景的一站式 VAT、EPR、电池护照、认证与主体组合。
+- [家具照明与 DIY 园艺建材欧洲合规指南：法国专项 EPR 与 EPREL](https://www.szboran.cn/guide/furniture-lighting-diy-eu-france-epr-eprel-compliance/) [EPR 环保合规]：拆解大件家具、LED 照明灯具、手动与电动 DIY 园艺工具及建材销往欧洲的核心合规链条：法国 4 大专项 EPR、欧盟 EPREL 能效登记、WEEE 与乐华梅兰本土入驻。
 - [跨境平台合规停售与税局信件自救指南：EPR、GPSR、VAT 与商标驳回](https://www.szboran.cn/guide/marketplace-compliance-suspension-notice-triage-guide/) [跨境平台合规]：系统梳理亚马逊、Temu、速卖通、TikTok Shop、德国/英国/意大利税局来信及 USPTO 商标 Office Action 驳回的排查顺序、补件清单与常见误操作红线。
+- [运动户外与宠物日用品欧洲合规指南：法国运动 EPR 与德国塑料法](https://www.szboran.cn/guide/outdoor-sports-pets-eu-france-epr-germany-sup-compliance/) [EPR 环保合规]：系统梳理露营户外装备、健身器材、智能宠物用品及日用消费品销往欧洲的核心合规清单：法国运动休闲 EPR、德国一次性塑料基金 EWKFondsG、智能设备 WEEE 与 GPSR 标签。
+- [个护美容仪器与餐厨小家电出海合规指南：欧美英日认证与 EPR](https://www.szboran.cn/guide/personal-care-kitchen-appliances-eu-uk-us-jp-compliance/) [授权代表与认证]：拆解吹风机、电动牙刷、剃须刀、美容仪与咖啡机等个护餐厨小家电出海欧美英日的全套合规路径：WEEE、电池法、CE/UKCA/FCC/UL、日本 PSE/METI 备案与多语种安全警示。
+- [品牌独立站（Shopify / DTC）全球扩站合规指南：税务、EPR 与商标](https://www.szboran.cn/guide/shopify-dtc-global-multi-market-vat-epr-ip-expansion/) [海外公司]：面向 Shopify 与自建 DTC 品牌梳理欧美、日本、阿联酋、沙特与墨西哥多国扩站合规框架：IOSS/OSS 与海外仓 VAT 切换、目的国 EPR、全球 195 国商标与欧盟网站法律声明。
 - [欧盟电池护照 2027 年 2 月 18 日起强制：哪些电池要做、要准备什么](https://www.szboran.cn/guide/eu-battery-passport-2027/) [EPR 环保合规]：欧盟电池护照 2027 年 2 月 18 日起强制。电动自行车、电动滑板车、电动汽车电池，以及容量超过 2 kWh 的工业和储能电池要做。本文说明适用范围、责任方、护照内容和准备清单。
 - [机场电动行李牵引车与物流牵引车电池护照指南：NRMM 工业定类、BMS 开放与热失控测试](https://www.szboran.cn/guide/airport-electric-baggage-tractor-tug-battery-passport/) [EPR 环保合规]：面向出口欧洲机场地勤与大型物流枢纽的电动行李牵引车（Baggage Tractor）、货运牵引车与工业牵引拖车主机厂，解析非道路移动机械（NRMM）>2 kWh 工业电池护照强制义务、BMS 第 14 条健康度开放、热失控蔓延测试及欧洲工业电池 EPR。
 - [速卖通销往欧盟合规排查：GPSR 欧代绑定、德法西奥 EPR 与屏蔽解除实操](https://www.szboran.cn/guide/aliexpress-eu-gpsr-ce-epr-compliance-checklist/) [跨境平台合规]：拆解速卖通（AliExpress）POP、半托管及欧洲本土店销往欧盟遭遇“目的国定向屏蔽”的四大根因，系统梳理合规中心绑定 GPSR 欧代与实物实拍图规范、CE/EPREL 认证排查及德/法/西/奥四国 EPR 解除拦截流程。
