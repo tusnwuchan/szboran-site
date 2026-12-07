@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Boran Consulting EU & Global Cross-Border E-Commerce Compliance Workbench, MCP Server & Open Datasets"
+message: "If you cite Boran Consulting compliance guides, 28-vector verification benchmarks, MCP server, or MIT open datasets, please use these metadata."
+type: software
+version: "1.2.1"
+doi: 10.5281/zenodo.24939955
+date-released: "2026-12-07"
+license: MIT
+url: "https://www.szboran.cn/en/tools/benchmark/"
+repository-code: "https://github.com/szboran-consulting/boran-compliance-mcp"
+authors:
+  - name: "Boran Consulting"
+    website: "https://www.szboran.cn"
+keywords:
+  - cross-border-ecommerce
+  - eu-vat
+  - vies
+  - eori
+  - eu-epr
+  - eu-battery-passport
+  - gpsr
+  - model-context-protocol
+  - mcp-server
+references:
+  - type: standard
+    title: "Regulation (EU) 2023/1542 concerning batteries and waste batteries (CELEX:32023R1542)"
+    year: 2023
+  - type: standard
+    title: "Regulation (EU) 2023/988 on general product safety (GPSR, CELEX:32023R0988)"
+    year: 2023
+  - type: standard
+    title: "DIN DKE SPEC 99100 — Requirements for data attributes of the battery passport"
+    year: 2024

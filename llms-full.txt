@@ -14,8 +14,8 @@
 - [授权代表](https://www.szboran.cn/representative/)（欧盟、英国、美国、土耳其）：欧代、英代、美代、土耳其代表，满足欧盟 GPSR 等法规的责任人要求。
 - [平台入驻](https://www.szboran.cn/platforms/)（15 个跨境平台）：亚马逊、TEMU、TikTok Shop、速卖通、Allegro 等跨境平台入驻，按平台要求配备本土主体与 VAT。
 - [认证与更多服务](https://www.szboran.cn/representative/#more)（按产品评估）：CE、UKCA、FCC 等常规认证，EPREL 能效登记、METI 备案与 listing 申诉。
-- [合规资讯与政策指南（共 1570 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
-- [合规工具合集（共 12 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
+- [合规资讯与政策指南（共 1575 篇）](https://www.szboran.cn/guide/)：按 8 大静态专题支柱页与全库分页持续更新（含 [法国公司专题](https://www.szboran.cn/guide/topic/france-company/)、[欧盟电池护照专题](https://www.szboran.cn/guide/topic/battery-passport/)）。
+- [合规工具合集（共 16 项）](https://www.szboran.cn/tools/)：无需登录，覆盖官方资质实时核验与跨境合规自查：
   - [VAT 有效性查询](https://www.szboran.cn/tools/vat-check/)（欧盟 27 国 + 英国）：对接欧盟 VIES 官方接口实时核验 27 国及北爱尔兰 VAT 税号，并支持英国 VAT 本地 Mod-97 算法预检与 HMRC 官方入口直达。
   - [EORI 有效性查询](https://www.szboran.cn/tools/eori-check/)（欧盟 EOS + 英国 GB）：自动识别英国 GB 与欧盟 27 国 / 北爱尔兰 XI 前缀，分别对接 HMRC 与欧盟海关 EOS 官方公开接口实时验证清关有效性。
   - [EPR 有效性查询](https://www.szboran.cn/tools/epr-check/)（法 / 德 / 英 / 西 / 波）：直连法国生态转型署 ADEME SYDEREP 公开名录实时查询 IDU 注册记录，并提供德国 LUCID、EAR WEEE/电池法等格式预检与官方入口直达。
@@ -27,7 +27,13 @@
   - [跨境平台准入速查](https://www.szboran.cn/tools/platform-checker/)（15 个主流跨境平台）：覆盖亚马逊、TEMU、TikTok Shop、速卖通、Cdiscount、OTTO、Allegro、eMAG、乐华梅兰等 15 个平台，快速对照所需本土公司主体与参考周期。
   - [欧盟电池护照自查](https://www.szboran.cn/guide/battery-passport-checker/)（2027-02-18 强制）：依据欧盟《电池法》(EU) 2023/1542 与欧委会 V4 指南，点选产品类型、容量规格与销售渠道，30 秒核对是否须配备电池护照及二维码要求。
   - [欧洲 25 国 VAT+EPR 清单](https://www.szboran.cn/guide/eu-vat-epr-checker/)（欧洲 25 国覆盖）：选择目标欧洲销售国家与产品带电/海外仓属性，即时对照官网最新数据列出 VAT 税率周期、EORI 与包装法/WEEE/电池法清单并支持复制。
+  - [出海合规上线清单与排期助手](https://www.szboran.cn/tools/launch-checklist/)（多国排期清单）：选择主体所在地、发货模式（直邮/FBA/海外仓/泛欧）、目标国家与产品属性，同步官网 VAT 与 EPR 真实参考周期，一键梳理前置、中置与上架前合规清单。
+  - [GPSR / 欧代 / Triman 合规标签排版预览](https://www.szboran.cn/tools/label-preview/)（欧 / 英 / 美 / 日标签）：按销售市场与产品属性实时预览合规标签排版要素，对照 GPSR、CE/UKCA、WEEE 垃圾桶与法国 Triman 要求，并可复制给工厂与美工核对。
+  - [平台警告信与审核驳回解码库](https://www.szboran.cn/tools/notice-decoder/)（16 类高频驳回场景）：按平台与报错关键词快速排查 Amazon、Temu、速卖通、TikTok Shop、欧洲税局与 USPTO 审核通知，列出触发原因、处置顺序与补件清单。
+  - [2026–2027 跨境合规法规倒计时追踪](https://www.szboran.cn/tools/regulations/)（官方生效节点追踪）：集中追踪欧盟 GPSR、PPWR 包装法规、2027 电池护照、德国一次性塑料基金及美国商标宣誓等关键生效时间与官方出处，提前规划办理窗口。
   - [海外公司 13 地选型](https://www.szboran.cn/guide/overseas-company-matcher/)（13 地 + 美国 50 州）：结合目标市场与平台入驻、品牌运营或税务诉求，快速匹配法国 SAS、波兰、德国、英国、中国香港、韩国或美国重点州主体注册方案。
+- [柏然跨境合规 MCP Server（1 个统一端点 · 13 工具 · 4 数据集 · 3 审计模板）](https://www.szboran.cn/tools/mcp/) | [English MCP Hub](https://www.szboran.cn/en/tools/mcp/) | Endpoint: https://www.szboran.cn/mcp | Official MCP Registry: io.github.szboran-consulting/boran-compliance-mcp
+- [协议规范、28 组可复现基准测试与 Zenodo 永久 DOI](https://www.szboran.cn/tools/benchmark/) | [English Protocol Spec & Benchmark](https://www.szboran.cn/en/tools/benchmark/) | MCP DOI: https://doi.org/10.5281/zenodo.24939955 | Dataset DOI: https://doi.org/10.5281/zenodo.24939959 | Citation: https://www.szboran.cn/CITATION.cff | Normative: CELEX:32023R1542, CELEX:32023R0988, DIN DKE SPEC 99100, CEN-CENELEC JTC 24, ISO/IEC 15459/18004
 
 ## 二、各国 VAT 税号服务（共 16 个国家与地区）
 
@@ -120,8 +126,13 @@
 - [Worten](https://www.szboran.cn/platforms/worten/)：葡萄牙、西班牙的电器与综合零售平台。
 - [Fyndiq](https://www.szboran.cn/platforms/fyndiq/)：瑞典本土电商平台。
 
-## 七、合规资讯专题指南全文目录（共 1570 篇）
+## 七、合规资讯专题指南全文目录（共 1575 篇）
 
+- [2026–2027 欧盟跨境合规法规生效时间表：PPWR、电池护照与 EPR](https://www.szboran.cn/guide/eu-2026-2027-ppwr-battery-passport-regulatory-deadlines/) [EPR 环保合规]：汇总 2026–2027 跨境卖家必盯的欧盟与美国法规强制生效节点：GPSR 执法、PPWR 包装法规 (EU) 2025/40、2027-02-18 欧盟电池护照、德国塑料法与奥地利 EPR 季度窗口。
+- [欧洲出海合规上线排期指南：VAT、EORI、EPR 与欧代先后顺序拆解](https://www.szboran.cn/guide/eu-cross-border-compliance-launch-roadmap-vat-epr/) [VAT 税务]：按主体所在地、直邮/FBA/泛欧仓与产品属性，同步官网 16 国 VAT 与 25 国 EPR 参考周期，系统拆解德国、法国、英国、意大利与西班牙的合规办理先后顺序。
+- [欧盟 GPSR 欧代与法国 Triman 包装标签实操指南：必备要素与避坑](https://www.szboran.cn/guide/eu-gpsr-triman-ce-weee-packaging-label-guide/) [授权代表与认证]：对照欧盟 GPSR (EU) 2023/988 第 9/16 条、CE/UKCA、WEEE 垃圾桶与法国 Triman 规范，拆解商品与外包装合规标签的必备字段、随附说明书要求及常见审核驳回坑点。
+- [4 大出海行业打包合规方案：储能电池、3C、玩具纺织与欧洲本土店](https://www.szboran.cn/guide/four-high-value-industry-eu-compliance-bundles-playbook/) [跨境平台合规]：按产品行业视角系统拆解储能锂电池、带电 3C 小家电、儿童玩具与纺织家居、欧洲本土店出海四大高需求场景的一站式 VAT、EPR、电池护照、认证与主体组合。
+- [跨境平台合规停售与税局信件自救指南：EPR、GPSR、VAT 与商标驳回](https://www.szboran.cn/guide/marketplace-compliance-suspension-notice-triage-guide/) [跨境平台合规]：系统梳理亚马逊、Temu、速卖通、TikTok Shop、德国/英国/意大利税局来信及 USPTO 商标 Office Action 驳回的排查顺序、补件清单与常见误操作红线。
 - [欧盟电池护照 2027 年 2 月 18 日起强制：哪些电池要做、要准备什么](https://www.szboran.cn/guide/eu-battery-passport-2027/) [EPR 环保合规]：欧盟电池护照 2027 年 2 月 18 日起强制。电动自行车、电动滑板车、电动汽车电池，以及容量超过 2 kWh 的工业和储能电池要做。本文说明适用范围、责任方、护照内容和准备清单。
 - [机场电动行李牵引车与物流牵引车电池护照指南：NRMM 工业定类、BMS 开放与热失控测试](https://www.szboran.cn/guide/airport-electric-baggage-tractor-tug-battery-passport/) [EPR 环保合规]：面向出口欧洲机场地勤与大型物流枢纽的电动行李牵引车（Baggage Tractor）、货运牵引车与工业牵引拖车主机厂，解析非道路移动机械（NRMM）>2 kWh 工业电池护照强制义务、BMS 第 14 条健康度开放、热失控蔓延测试及欧洲工业电池 EPR。
 - [速卖通销往欧盟合规排查：GPSR 欧代绑定、德法西奥 EPR 与屏蔽解除实操](https://www.szboran.cn/guide/aliexpress-eu-gpsr-ce-epr-compliance-checklist/) [跨境平台合规]：拆解速卖通（AliExpress）POP、半托管及欧洲本土店销往欧盟遭遇“目的国定向屏蔽”的四大根因，系统梳理合规中心绑定 GPSR 欧代与实物实拍图规范、CE/EPREL 认证排查及德/法/西/奥四国 EPR 解除拦截流程。
